@@ -20,12 +20,7 @@ I'm writing about the progress in the [VKDriven](/blog/vkdriven-1/) blog series.
 - HDR rendering with a tonemapping pass (AgX, ACES, Reinhard, Khronos PBR Neutral) and adjustable exposure
 - Cascaded shadow maps: four stable cascades (bounding-sphere fit and texel snapping to stop shimmering), practical split scheme, normal-offset bias and PCF
 - Slang shaders compiled to SPIR-V at runtime, with hot-reload
+- GPU-driven rendering: a compute shader frustum culls every draw for the camera and each shadow cascade, and each pass is a single indirect draw call
 - ImGui debug UI and a fly camera
-
-## Planned features
-
-- **Two-pass Hi-Z occlusion culling**
-- **GPU-driven rendering:** compute frustum culling and the whole scene in one indirect draw call
-- **Profiling:** per-pass GPU timings and case studies with Nsight / Radeon GPU Profiler
 
 <Img src="ex1.webp" alt="VKDriven rendering Sponza" />

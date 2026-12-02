@@ -1,6 +1,6 @@
 ---
-title: 'VKDriven #11 - GPU driven rendering'
-description: 'GPU driven rendering'
+title: 'VKDriven #11 - GPU Driven Rendering'
+description: 'GPU driven rendering with frustum culling'
 date: '2026-11-30'
 hidden: false
 ---

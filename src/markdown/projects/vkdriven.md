@@ -22,6 +22,7 @@ I'm writing about the progress in the [VKDriven](/blog/vkdriven-1/) blog series.
 - Slang shaders compiled to SPIR-V at runtime, with hot-reload
 - GPU-driven rendering: a compute shader frustum culls every draw for the camera and each shadow cascade, and each pass is a single indirect draw call
 - Screen space ambient occlusion (SSAO): hemisphere sampling with a range check, a noise texture to hide banding, and a blur
+- Fast approximate anti-aliasing (FXAA): FXAA 3.11 (quality version) as a full-screen post-processing pass
 - ImGui debug UI and a fly camera
 
 <Img src="ex1.webp" alt="VKDriven rendering Sponza with SSAO enabled" />

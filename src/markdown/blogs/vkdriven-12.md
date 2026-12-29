@@ -59,6 +59,6 @@ We've covered shadow acne before in previous blog posts. The same thing happens 
 
 # Conclusion
 
-<ImgCompare before="vkdriven.webp" after="vkdriven-ssao.webp" beforeLabel="Final render" afterLabel="SSAO only" start={60} caption="Drag to compare the final render with the SSAO on its own" alt="VKDriven rendering Sponza, with debug panels on the left" />
+<ImgCompare before="vkdriven.webp" after="vkdriven-ssao.webp" beforeLabel="Final render" afterLabel="SSAO only" start={60} caption="Drag to compare the final render with the SSAO on its own" alt="VKDriven rendering the Sponza courtyard, with curtains and hanging planters along the walls" />
 
 <YoutubeMusic src="0lI_KzhfIBk" />

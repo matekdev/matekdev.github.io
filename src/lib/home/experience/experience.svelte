@@ -10,7 +10,10 @@
 
 	function formatDate(date: string | undefined) {
 		if (!date) return 'Present';
-		return new Date(date + 'T00:00:00').toLocaleString('en-US', { month: 'long', year: 'numeric' });
+		return new Date(date + 'T00:00:00').toLocaleString('en-US', {
+			month: 'short',
+			year: 'numeric'
+		});
 	}
 
 	function getSkills(skills: string | undefined) {
@@ -21,8 +24,8 @@
 {#snippet roleDetails(role: RoleDetails)}
 	<p class="text-gray">{role.subheading} • {role.location}</p>
 	{#if role.startDate}
-		<p class="pt-1 text-sm font-medium uppercase tracking-[0.08em] text-bluegray">
-			{formatDate(role.startDate)} - {formatDate(role.endDate)}
+		<p class="pt-1 text-sm font-medium text-bluegray">
+			{formatDate(role.startDate)} – {formatDate(role.endDate)}
 		</p>
 	{/if}
 	{#if role.accomplishments}

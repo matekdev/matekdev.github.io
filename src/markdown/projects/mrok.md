@@ -24,6 +24,8 @@ MROK is a solo project. The voxel engine, netcode and game systems are all custo
 - **Late joins:** a joining player gets the map seed plus only the chunks that changed, run-length encoded and compressed. Player-made maps transfer in 64 KB parts
 - **Movement checks:** movement is owner-driven at 125 Hz, and the server sanity-checks speed, walls and flight
 
+<Youtube id="IbwvaNknYRw" />
+
 <Img src="capsule.webp" alt="A player firing the lightning gun into a demon horde beneath the MROK logo" />
 
 <Img src="crucible.webp" alt="Crucible: a roguelike run against an endless demon horde, solo or co-op" />

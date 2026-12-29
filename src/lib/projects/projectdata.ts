@@ -103,6 +103,18 @@ export const ProjectData: App.Project[] = [
 		href: '/projects/ttt'
 	},
 	{
+		name: 'Turtle Links',
+		description: 'Short link manager for teams',
+		skills: 'TypeScript, Svelte, Supabase, Tailwind',
+		href: '/projects/turtle-links'
+	},
+	{
+		name: 'Retter',
+		description: 'Cross-platform Reddit app',
+		skills: 'Dart, Flutter, MobX',
+		href: '/projects/retter'
+	},
+	{
 		name: 'Other Projects',
 		description: 'Other projects available on my personal GitHub',
 		skills: '',

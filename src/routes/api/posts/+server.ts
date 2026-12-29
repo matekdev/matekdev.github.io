@@ -29,9 +29,9 @@ function readingTime(raw: string) {
 	return Math.max(1, Math.round(words / 220));
 }
 
-// Frontmatter `cover` wins, otherwise the first local <Img> in the post.
+// Frontmatter `cover` wins, otherwise the first local <Img> or <ImgCompare> in the post.
 function findCover(slug: string, raw: string, cover?: string) {
-	const src = cover ?? raw.match(/<Img[^>]*\ssrc="([^"]+)"/)?.[1];
+	const src = cover ?? raw.match(/<Img(?:Compare)?\s(?:[^>]*\s)?(?:src|after)="([^"]+)"/)?.[1];
 	if (!src) return undefined;
 	if (src.startsWith('http')) return src;
 	const publicPath = `/markdown/blog/${slug}/${src}`;

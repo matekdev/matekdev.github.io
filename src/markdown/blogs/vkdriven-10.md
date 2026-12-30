@@ -20,3 +20,5 @@ A follow up to the [last set of notes](/blog/vkdriven-9/). I kept studying for t
 # Transparency
 
 <Img src="transparency.webp" alt="Transparency: objects have to be sorted back to front for blending to come out right, and alpha testing either keeps or fully discards a pixel, which disables early-z" />
+
+<YoutubeMusic src="SGc7LTJ810w" />

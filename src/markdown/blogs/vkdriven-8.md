@@ -66,3 +66,5 @@ In our previous skybox/cubemap blogs we rendered it as a full on cube (mapping e
 # Stopping here
 
 I decided to stop at the skybox rather than go through the rest of IBL (irradiance maps, prefiltered environment maps and a BRDF lookup table). It's a lot of extra work for a fairly subtle difference in a scene like Sponza, and nothing coming up next depends on it, so I'm moving on to other things instead.
+
+<YoutubeMusic src="VGg6tg8xEmw" />

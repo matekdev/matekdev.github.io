@@ -130,3 +130,5 @@ Lo = Σ  ( kD · albedo / π  +  D·F·G / (4 · (n·v) · (n·l)) ) · radiance
 # Conclusion
 
 <Img src="result.webp" caption="Wow it still looks like crap"  />
+
+<YoutubeMusic src="8xQiehjWRB0" />

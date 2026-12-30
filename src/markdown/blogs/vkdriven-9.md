@@ -44,3 +44,5 @@ Most of the topics have their own entry if you want the longer version with code
 <Img src="pbr.webp" alt="PBR: energy conservation, reflection and refraction as specular and diffuse, how metallic changes the split, and the Fresnel effect" />
 
 <Img src="brdf.webp" alt="The microfacet model and roughness, what a BRDF is, and Cook-Torrance with Lambert diffuse and a specular term split into distribution, geometry and Fresnel" />
+
+<YoutubeMusic src="Tvf8jSaOJGc" />

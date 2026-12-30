@@ -20,3 +20,5 @@ You'll most likely end up with shadow acne. This is because our shadow map resol
 The shadows look extremely hard and jagged so we want to smooth them out. We go ahead and look at surrounding shadow values and average them out, this creates a smooth gradient rather than a hard yes/no of whether or not a point is in the shadow.
 
 <Img src="shadows.webp" caption="Shadows in Sponza" />
+
+<YoutubeMusic src="Shr_pHoGr2M" />

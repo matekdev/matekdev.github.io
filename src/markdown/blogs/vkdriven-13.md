@@ -40,3 +40,5 @@ Here's the general idea of how the algorithm works
 - Blurs fine texture detail
 - Shimmering (tiny details like wires pop in and out since it sometimes might get blurred, other times skipped)
     - FXAA doesn't cause this but it doesn't fix it either
+
+<YoutubeMusic src="Lc-26SnSmok" />

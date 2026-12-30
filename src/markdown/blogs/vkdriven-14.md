@@ -52,3 +52,5 @@ Again, it's pretty subtle at full size, so here's the flower pot zoomed in 6x.
 - Memory cost (increases as you increase samples)
 - Awful to use in deferred rendering (Each g-buffer attachment requires a sample increase count)
 - Only smooths triangle edges, not shimmer inside them
+
+<YoutubeMusic src="uxPN-apN9X4" />

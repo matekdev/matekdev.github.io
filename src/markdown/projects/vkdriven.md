@@ -4,8 +4,6 @@ git: 'https://github.com/matekdev/vkdriven'
 skills: 'C++, Vulkan, Slang, ImGui'
 ---
 
-🚧 **Work in progress.** VKDriven is in early development, so expect things to change.
-
 VKDriven is a Vulkan 1.3 renderer written in modern C++, built up one feature at a time. It's my third attempt at graphics programming after [Lean Engine](/projects/lean-engine/) and [Based Engine](/projects/based-engine/), and this time the end goal is GPU-driven rendering.
 
 I'm writing about the progress in the [VKDriven](/blog/vkdriven-1/) blog series.
@@ -23,6 +21,7 @@ I'm writing about the progress in the [VKDriven](/blog/vkdriven-1/) blog series.
 - GPU-driven rendering: a compute shader frustum culls every draw for the camera and each shadow cascade, and each pass is a single indirect draw call
 - Screen space ambient occlusion (SSAO): hemisphere sampling with a range check, a noise texture to hide banding, and a blur
 - Fast approximate anti-aliasing (FXAA): FXAA 3.11 (quality version) as a full-screen post-processing pass
+- Multisample anti-aliasing (MSAA): 2x, 4x or 8x, with alpha to coverage for alpha-tested materials and an HDR weighted resolve
 - ImGui debug UI and a fly camera
 
 <Img src="ex1.webp" alt="VKDriven rendering Sponza with SSAO enabled" />

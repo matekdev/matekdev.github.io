@@ -64,7 +64,7 @@
 					</div>
 				</div>
 				<div
-					class="flex h-28 w-28 min-w-28 overflow-hidden rounded-md border border-white/10 bg-[#111113] shadow-xl md:h-36 md:w-36 md:min-w-36"
+					class="hidden h-36 w-36 min-w-36 overflow-hidden rounded-md border border-white/10 bg-[#111113] shadow-xl md:flex"
 				>
 					<img
 						src={resolveProjectThumbnailPath(page.metadata.name)}

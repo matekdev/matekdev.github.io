@@ -24,4 +24,8 @@ I'm writing about the progress in the [VKDriven](/blog/vkdriven-1/) blog series.
 - Multisample anti-aliasing (MSAA): 2x, 4x or 8x, with alpha to coverage for alpha-tested materials and an HDR weighted resolve
 - ImGui debug UI and a fly camera
 
+This video only showcases features up until December 30th, 2026:
+
+<Youtube id="wVpR54lSi-8" />
+
 <Img src="ex1.webp" alt="VKDriven rendering Sponza with SSAO enabled" />

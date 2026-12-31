@@ -7,7 +7,7 @@ hidden: false
 
 So I finished up https://www.howtovulkan.com which left me with a ~1000 line `main.cpp` file with everything I needed. The next step was to abstract away all the logic, this blog will talk about the different parts of that process. Here's a [snapshot of the repo](https://github.com/matekdev/vkdriven/tree/a7f913bc6b23d73c99d5bffeaf1ecc8951c19bf8) as it stood when I wrote this post.
 
-<Img src="vkdriven-2.webp" alt="VKDriven viewport showing a colorful monkey head render and rendering statistics" />
+<Img src="vkdriven-2.webp" alt="A colorful monkey head rendered in VKDriven" />
 
 # `app.cpp`
 

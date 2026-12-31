@@ -27,5 +27,3 @@ I'm writing about the progress in the [VKDriven](/blog/vkdriven-1/) blog series.
 This video only showcases features up until December 30th, 2026:
 
 <Youtube id="wVpR54lSi-8" />
-
-<Img src="ex1.webp" alt="VKDriven rendering Sponza with SSAO enabled" />
